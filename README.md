@@ -22,7 +22,16 @@ Primary method:
 assess_claim(card_id: str, claim: str, source_url: str)
 ```
 
-The contract rejects non-HTTPS evidence, duplicate card IDs, unknown verdicts, and empty rationales.
+The contract rejects non-HTTPS evidence, duplicate card IDs, unknown verdicts, empty rationales, and malformed AI output.
+
+## Live Studionet deployment
+
+- Contract: [`0x3862eB875bA112F8eB2C32dfFD54365f45593089`](https://explorer-studio.genlayer.com/address/0x3862eB875bA112F8eB2C32dfFD54365f45593089)
+- Deployment transaction: [`0xf9e32cc6ceeb1ae13c5561fcacb2b6a1c6835dd49cb009561a69ae31fdc8620f`](https://explorer-studio.genlayer.com/tx/0xf9e32cc6ceeb1ae13c5561fcacb2b6a1c6835dd49cb009561a69ae31fdc8620f)
+- Verified write transaction: [`0x7319a875868b1e5b7e79c63c79e2d85f97246888f02b3ce768a314a1baec81d7`](https://explorer-studio.genlayer.com/tx/0x7319a875868b1e5b7e79c63c79e2d85f97246888f02b3ce768a314a1baec81d7)
+- Result: `FINALIZED`, `MAJORITY_AGREE`, execution `SUCCESS`
+
+The verified card assessed GenLayer's own network documentation and stored a `SUPPORTED` verdict under the deploying wallet.
 
 ## Verification
 
