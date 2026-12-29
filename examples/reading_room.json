@@ -1,0 +1,30 @@
+{
+  "source_url": "https://reading-room.invalid/hours",
+  "source_text": "The North Pier Reading Room opens at 09:00 on Saturdays and closes at 17:00.",
+  "cards": [
+    {
+      "card_id": "hours",
+      "claim": "On Saturdays the reading room opens at 09:00.",
+      "reply": {
+        "verdict": "SUPPORTED",
+        "rationale": "The notice gives 09:00 as the Saturday opening time."
+      }
+    },
+    {
+      "card_id": "admission",
+      "claim": "Saturday admission is free.",
+      "reply": {
+        "verdict": "INSUFFICIENT",
+        "rationale": "The notice lists opening hours but gives no admission price."
+      }
+    },
+    {
+      "card_id": "closing",
+      "claim": "On Saturdays the reading room closes at 20:00.",
+      "reply": {
+        "verdict": "CONTRADICTED",
+        "rationale": "The notice gives 17:00 as the Saturday closing time."
+      }
+    }
+  ]
+}
